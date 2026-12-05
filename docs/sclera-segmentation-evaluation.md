@@ -70,6 +70,15 @@ Prioritise a reviewed panel with enough cases across pigmentation, illumination 
 
 Outstanding questions are whether the panel contains enough reviewed regional annotations, which boundary deviations materially affect the downstream colour measurement, and whether the exact TransFuse checkpoint overlaps with the test subjects. The review verified the available source tables and ERUA’s documented figures. Independent experimental replication remains outstanding.
 
+## 8. Evaluation handoff checklist
+
+Use this checklist to assemble the evidence for a baseline–candidate comparison under §3 and §6. The [evaluation panel protocol](evaluation-panel.md) defines the manifest and optional region columns, and the [baseline guide](transfuse-baseline.md) documents the inference and scoring commands.
+
+- [ ] **Run record.** Save the repository revision, panel manifest revision, checkpoint identifiers and exact commands or configurations for both models. Record unresolved checkpoint provenance with the comparison.
+- [ ] **Pairing and coverage.** Reconcile the expected test IDs with the prediction and score files for each model and each raw or cleaned variant. Record missing outputs and exclusions by ID and reason, and give the contributing counts for each regional metric.
+- [ ] **Review evidence.** Link selected overlays to their per-image score rows and note the anatomical location and direction of each reviewed error. Include cases where the scores and visual review lead to different conclusions about mask quality.
+- [ ] **Decision record.** Link the participant-level comparison and review notes to the criteria fixed before testing. Record whether each criterion was met or remains unresolved, and cite the evidence supporting that status.
+
 ## Bibliography
 
 [1] Vitek, M., Das, A., Pourcenoux, Y., et al. (2020). SSBC 2020: Sclera Segmentation Benchmarking Competition in the Mobile Environment. *IEEE/IAPR International Joint Conference on Biometrics*, 1–10. [DOI](https://doi.org/10.1109/IJCB48548.2020.9304881) · [Author paper, Table 3](https://lmi.fe.uni-lj.si/wp-content/uploads/2020/11/IJCB_SSBC_2020.pdf#page=6).
